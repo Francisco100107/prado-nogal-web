@@ -1,0 +1,330 @@
+{
+ "zapatera-roble-laterales": [
+  1125,
+  1484,
+  640,
+  844,
+  1125,
+  1484
+ ],
+ "zapatera-blanca-laterales": [
+  1125,
+  1500,
+  640,
+  853,
+  1125,
+  1500
+ ],
+ "zapatera-blanca-corrediza": [
+  1125,
+  1472,
+  640,
+  837,
+  1125,
+  1472
+ ],
+ "zapatera-nogal-corrediza": [
+  1106,
+  1470,
+  640,
+  851,
+  1106,
+  1470
+ ],
+ "zapatera-nogal-puerta": [
+  1125,
+  1447,
+  640,
+  823,
+  1125,
+  1447
+ ],
+ "zapatera-columna-blanca": [
+  768,
+  1024,
+  640,
+  853,
+  768,
+  1024
+ ],
+ "zapatera-blanca-habitacion": [
+  768,
+  960,
+  640,
+  800,
+  768,
+  960
+ ],
+ "zapatera-gris-corrediza": [
+  768,
+  1024,
+  640,
+  853,
+  768,
+  1024
+ ],
+ "placard-nogal-corredizo": [
+  1125,
+  1421,
+  640,
+  808,
+  1125,
+  1421
+ ],
+ "placard-blanco-estantes": [
+  1125,
+  1493,
+  640,
+  849,
+  1125,
+  1493
+ ],
+ "placard-blanco-baulera": [
+  1131,
+  1500,
+  640,
+  849,
+  1131,
+  1500
+ ],
+ "placard-corredizo-baulera": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "placard-nogal-baulera": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "placard-blanco-corredizo": [
+  768,
+  960,
+  640,
+  800,
+  768,
+  960
+ ],
+ "armario-corredizo-blanco": [
+  1125,
+  1450,
+  640,
+  825,
+  1125,
+  1450
+ ],
+ "cocina-nogal-aereos": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "barra-desayunadora": [
+  1440,
+  1751,
+  640,
+  778,
+  1440,
+  1751
+ ],
+ "bajomesada-cajones": [
+  1600,
+  1203,
+  640,
+  481,
+  3032,
+  2280
+ ],
+ "cocina-blanca-isla": [
+  1440,
+  1080,
+  640,
+  480,
+  1440,
+  1080
+ ],
+ "isla-tapa-madera": [
+  640,
+  483,
+  640,
+  483,
+  640,
+  483
+ ],
+ "aparador-cajones-tapa-madera": [
+  639,
+  482,
+  639,
+  482,
+  639,
+  482
+ ],
+ "mueble-bajo-anafe": [
+  768,
+  1024,
+  640,
+  853,
+  768,
+  1024
+ ],
+ "aereos-roble-gris": [
+  1440,
+  1080,
+  640,
+  480,
+  1440,
+  1080
+ ],
+ "aereos-blancos": [
+  1440,
+  1080,
+  640,
+  480,
+  1440,
+  1080
+ ],
+ "cajonera-isla": [
+  768,
+  1024,
+  640,
+  853,
+  768,
+  1024
+ ],
+ "columna-bano-gris": [
+  640,
+  848,
+  640,
+  848,
+  640,
+  848
+ ],
+ "mueble-alto-nicho": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "columna-alacena-blanca": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "despensa-puertas-blancas": [
+  640,
+  848,
+  640,
+  848,
+  640,
+  848
+ ],
+ "muebles-heladera": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "mueble-termotanque": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "biblioteca-roble-corrediza": [
+  600,
+  750,
+  600,
+  750,
+  600,
+  750
+ ],
+ "mueble-bajo-nogal": [
+  1600,
+  932,
+  640,
+  373,
+  3513,
+  2046
+ ],
+ "biblioteca-blanca-estantes": [
+  1125,
+  1500,
+  640,
+  853,
+  1125,
+  1500
+ ],
+ "cajonera-estantes-baja": [
+  839,
+  634,
+  640,
+  484,
+  839,
+  634
+ ],
+ "mueble-microondas-blanco": [
+  1107,
+  1460,
+  640,
+  844,
+  1107,
+  1460
+ ],
+ "rincon-estantes-roble": [
+  1440,
+  1920,
+  640,
+  853,
+  1440,
+  1920
+ ],
+ "estanteria-blanca-alta": [
+  768,
+  960,
+  640,
+  800,
+  768,
+  960
+ ],
+ "escritorio-flotante-madera": [
+  720,
+  1280,
+  640,
+  1138,
+  720,
+  1280
+ ],
+ "casita-juegos": [
+  1119,
+  1492,
+  640,
+  853,
+  1119,
+  1492
+ ],
+ "modulo-estantes-columna": [
+  768,
+  960,
+  640,
+  800,
+  768,
+  960
+ ]
+}
